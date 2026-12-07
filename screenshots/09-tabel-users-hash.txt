@@ -1,0 +1,5 @@
+id	nama	email	role	password_hash
+1	Administrator	admin@example.com	admin	$2y$10$TwkCqykxxRD6JwABBUelRuKMm4VGJQkRoxXkdylThOdHMl/7zsmVe
+2	Rafli	rafli.312510326@mhs.pelitabangsa.ac.id	user	$2y$10$gAi5XDVqnr2dy8UA2EO9tOuLu2JJsiJt/ohkw0WRwdBpKGkBancCS
+3	Budi Santoso	budi@example.com	user	$2y$10$TylRz8XH0e5oBpBkV6nm2.DCvthnl.AlV60CnlwIoRCIDlMtAWuBS
+7	Siti	siti@test.com	user	$2y$10$pL1Lv5o1SQzYw4cMkvU26epr1ncQV9MvH4oGz4QxctqAKkHdlv9N2

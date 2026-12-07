@@ -1,0 +1,20 @@
+# Praktikum 10 - URL rewrite ke front controller (index.php)
+AcceptPathInfo On
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Sesuaikan dengan nama folder project di htdocs/docroot
+    RewriteBase /Lab10Web/04_tugas_integrasi_modular/
+
+    # Layani file/direktori fisik secara langsung (assets, latihan/*.php)
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # Selain itu, teruskan ke index.php sebagai PATH_INFO
+    RewriteRule ^(.*)$ index.php/$1 [QSA,L]
+</IfModule>
+
+# Lindungi file konfigurasi dan dump SQL dari akses langsung via browser
+<FilesMatch "^(config\.php|database\.sql)$">
+    Require all denied
+</FilesMatch>
